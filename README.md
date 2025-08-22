@@ -53,7 +53,7 @@ Accuracy	Sensitivity	Specificity	# Params (M)	MACs (G)
 
 
 🙋‍♂️ Author
-Akshat Mishra
+Ankit pal
 
 
 
